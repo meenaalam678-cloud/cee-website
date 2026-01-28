@@ -264,7 +264,7 @@ color: blue;
 }
 .dot{
 margin-inline-start: 310px;
-margin-top:-200px ;
+margin-top:-210px ;
   
 }
 .point{
@@ -275,6 +275,86 @@ margin-inline-start: 310px;
 margin-inline-start: 310px;
 color: blue;
 }
+
+.Cap{
+margin-inline-start: 600px;
+margin-top:-212px;
+}
+
+.top{
+margin-inline-start: 600px;
+}
+
+.paint{
+margin-inline-start: 600px;
+color: blue;
+}
+.end{
+margin-inline-start: 900px;
+position: relative;
+top:-442px;
+margin-left:600px;
+
+}
+.pin{
+margin-inline-start:900px;
+position: relative;
+top:-450px;
+right:300px;
+font-size: 15px;
+}
+
+.ring{
+  margin-inline-start: 900px;
+position: relative;
+top:-450px;
+right:300px;
+color: blue;
+}
+.kite{
+margin-inline-start: 1000px;
+position: relative;
+top:-650px;
+right:80px; ;
+}
+.bar{margin-inline-start: 1000px;
+  position:relative;
+  top:-653px;
+  right:80px;
+
+}
+.room{
+  margin-inline-start: 1000px;
+  position: relative;
+  top: -650px;
+  right:80px;
+  color: blue;
+  font-size: 15px;
+  
+
+}
+.source{
+margin-inline-start:980px;
+position:relative;
+top:-615px;
+right:50px;
+  
+}
+.space{
+margin-inline-start: 900px;
+position: relative;
+top:-620px;
+}
+.bottle{
+margin-inline-start: 900px;
+position: relative;
+top:-620px;
+color: blue;
+}
+
+
+
+
 
 
 
@@ -299,4 +379,3 @@ color: blue;
 
 
   
-
