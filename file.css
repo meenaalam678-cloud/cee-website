@@ -230,7 +230,6 @@ margin-left:310px;
 
 
 
-
 .id{
 font-size: 18px;
 margin-top:20px;
@@ -257,7 +256,9 @@ color:blue;
 }
 
 .tap{
-margin-top: 60px;
+margin-top: 100px;
+position: relative;
+top: -100pxpx;
 }
 
 .class{
@@ -283,27 +284,34 @@ color: blue;
 .Cap{
 margin-inline-start: 600px;
 margin-top:-212px;
+position: relative;
+top:-18px;
+
 }
 
 .top{
 margin-inline-start: 600px;
+position: relative;
+top: -20px;
 }
 
 .paint{
 margin-inline-start: 600px;
 color: blue;
+position: relative;
+top:-15px;
 }
 .end{
 margin-inline-start: 900px;
 position: relative;
-top:-442px;
+top:-530px;
 margin-left:600px;
 
 }
 .pin{
 margin-inline-start:900px;
 position: relative;
-top:-450px;
+top:-530px;
 right:300px;
 font-size: 15px;
 }
@@ -311,48 +319,49 @@ font-size: 15px;
 .ring{
   margin-inline-start: 900px;
 position: relative;
-top:-450px;
+top:-490px;
 right:300px;
 color: blue;
 }
 .kite{
 margin-inline-start: 1000px;
 position: relative;
-top:-650px;
+top:-740px;
 right:80px; ;
 }
-.bar{margin-inline-start: 1000px;
+.bar{
+margin-inline-start: 1000px;
   position:relative;
-  top:-653px;
+  top:-745px;
   right:80px;
 
 }
 .room{
   margin-inline-start: 1000px;
   position: relative;
-  top: -650px;
+  top: -740px;
   right:80px;
   color: blue;
-  font-size: 15px;
+  font-size: 18px;
   
 
 }
 .source{
 margin-inline-start:980px;
 position:relative;
-top:-615px;
+top:-680px;
 right:50px;
   
 }
 .space{
 margin-inline-start: 900px;
 position: relative;
-top:-620px;
+top:-680px;
 }
 .bottle{
 margin-inline-start: 900px;
 position: relative;
-top:-620px;
+top:-678px;
 color: blue;
 }
 
