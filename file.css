@@ -188,6 +188,7 @@ font-size: 18px;
   align-items:center;
   padding-right:10px;
   padding-top: 20px;
+  
 
 }
 
@@ -208,7 +209,7 @@ display: flex;
 
 
 .card{
-  margin-left:680px;
+  margin-left:620px;
   padding-top:-150px;
   position: relative;
   top:-100px; 
@@ -226,6 +227,9 @@ width:50%;
 margin-left:310px;
  font-size: 20px;
 }
+
+
+
 
 .id{
 font-size: 18px;
