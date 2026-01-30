@@ -97,7 +97,7 @@ font-size:15px;
 
 
 }
-.body{
+.window{
  width: 500px;   
  font-size: 14px;
 }
@@ -258,14 +258,19 @@ color:blue;
 .tap{
 margin-top: 100px;
 position: relative;
-top: -100pxpx;
+top:10px;
 }
 
 .class{
 font-size: 15px;
+position: relative;
+top:15px;
 }
 .div{
 color: blue;
+position: relative;
+top:15px;
+
 }
 .dot{
 margin-inline-start: 310px;
@@ -319,7 +324,7 @@ font-size: 15px;
 .ring{
   margin-inline-start: 900px;
 position: relative;
-top:-490px;
+top:-525px;
 right:300px;
 color: blue;
 }
@@ -339,7 +344,7 @@ margin-inline-start: 1000px;
 .room{
   margin-inline-start: 1000px;
   position: relative;
-  top: -740px;
+  top: -745px;
   right:80px;
   color: blue;
   font-size: 18px;
@@ -365,6 +370,127 @@ top:-678px;
 color: blue;
 }
 
+.main-card{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+
+}
+.body{
+ background: #eef1f7;
+    padding: 40px;
+}
+/* MAIN CARD */
+.main-card {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px;
+    background: linear-gradient(135deg, #3a2f8f, #4b3fb3);
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    color: #fff;
+    position: relative;
+    top:-580px;
+}
+/* LEFT SIDE */
+.left {
+    width: 55%;
+}
+
+.top-tags {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.pill {
+    background: rgba(255,255,255,0.15);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.small {
+    background: #6c63ff;
+}
+
+.left h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    opacity: 0.85;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+/* SMALL BOXES */
+.small-boxes {
+    display: flex;
+    gap: 15px;
+}
+
+.box {
+    background: rgba(255,255,255,0.15);
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+/* RIGHT CARD */
+.right {
+    width: 35%;
+    background: rgba(255,255,255,0.12);
+    border-radius: 16px;
+    padding: 25px;
+}
+
+/* ICON */
+.icon-box {
+    width: 42px;
+    height: 42px;
+    background: #6c63ff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.right h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+}
+
+.right h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* DATE BAR */
+.date-row {
+    display: flex;
+    justify-content: space-between;
+    background: #5b50d8;
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+/* LIST */
+.right ul {
+    list-style: none;
+}
+
+.right li {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
 
 
 
