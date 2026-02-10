@@ -501,28 +501,57 @@ width:300px;
 
 }
 
+.pat{
+position: relative;
+top: -690px;
+left: 300px;
 
 
+h1{
+position: relative;
+left:40px;
+}
+ul{
+  display:flex;
+  flex-direction:column ;
+}
+}
+.keypad{
+position: relative;
+top: -1030px;
+left:550px;
+
+h1{
+  position: relative;
+  left:40px;
+  top:-20px;
+}
+
+ul{
+display:flex;
+flex-direction: column;
+position:relative;
+top:-20px;
+
+}
 
 
+}
+.time{
+  position: relative;
+  top: -1380px;
+  left: 800px;
+  h1{
+    position: relative;
+      left:40px;
+      top:-20px;
 
+  }
+  ul{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top:-20px;
+  }
 
-  
-  
-
-
-  
-  
-
-    
-
-  
-
-  
-  
-
-
-
-
-
-  
+}
